@@ -1,6 +1,6 @@
 {
   "name": "@fedot/token-seller-account",
-  "version": "0.9.7",
+  "version": "0.9.8",
   "description": "Учётная запись Token Seller: хост-мост к сервису и панель в настройках",
   "type": "module",
   "license": "UNLICENSED",
@@ -31,21 +31,25 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "~4.1.0",
-    "@deepseek-ai/dsh-agent": ">=0.2.0-rc.2 <0.3.0",
-    "@deepseek-ai/dsh-api-session-controller": ">=0.2.0-rc.2 <0.3.0",
-    "@deepseek-ai/dsh-client-store": ">=0.2.0-rc.2 <0.3.0",
-    "@deepseek-ai/dsh-credentials": ">=0.2.0-rc.2 <0.3.0",
-    "@deepseek-ai/dsh-typert-protocol": ">=0.2.0-rc.2 <0.3.0"
+    "@deepseek-ai/cordis": "~4.2.0",
+    "@deepseek-ai/dsh-agent": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-api-session-controller": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-client-store": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-credentials": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-typert-protocol": "^0.3.0-rc.2"
   },
   "dependencies": {
-    "@deepseek-ai/dsh-anonymous-user-id": ">=0.2.0-rc.2 <0.3.0",
+    "@deepseek-ai/dsh-anonymous-user-id": "^0.3.0-rc.2",
     "zod": "^4.6.5"
   },
   "devDependencies": {
-    "@deepseek-ai/dsh-agent": "0.2.2-rc.5",
-    "@deepseek-ai/dsh-api-session-controller": "0.2.2-rc.5",
-    "@deepseek-ai/dsh-client-store": "0.2.2-rc.5"
+    "@deepseek-ai/dsh-agent": "0.3.0-rc.2",
+    "@deepseek-ai/dsh-api-session-controller": "0.3.0-rc.2",
+    "@deepseek-ai/dsh-client-store": "0.3.0-rc.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@types/react": "~19.3.4",
+    "@types/react-dom": "~19.3.0"
   },
-  "packedAt": "30.11.2026, 19:42"
+  "packedAt": "15.12.2026, 02:35"
 }
