@@ -1,6 +1,6 @@
 {
   "name": "@fedot/token-seller-account",
-  "version": "0.3.0-rc.2",
+  "version": "0.3.0-rc.2.1",
   "description": "Учётная запись Token Seller: хост-мост к сервису и панель в настройках",
   "type": "module",
   "license": "UNLICENSED",
@@ -51,5 +51,5 @@
     "@types/react": "~19.3.4",
     "@types/react-dom": "~19.3.0"
   },
-  "packedAt": "15.12.2026, 07:15"
+  "packedAt": "16.12.2026, 08:17"
 }
