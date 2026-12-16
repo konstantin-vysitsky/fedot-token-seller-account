@@ -1,7 +1,7 @@
 # Плагин Token Seller для DeepSeek Harness
 
-Версия пакета: 0.3.0-rc.2.1
-Отметка архива: 16.12.2026, 08:17
+Версия пакета: 0.3.0-rc.2.2
+Отметка архива: 16.12.2026, 08:38
 
 Пакет подключает DeepSeek Harness к сервису **Token Seller** (федота.рф):
 вход по почте и паролю, получение ключа, баланс и история вызовов прямо в
@@ -16,7 +16,7 @@
 подверсия внутри той же версии DSH дописывается через точку (например,
 `0.3.0-rc.2.1`). На новой версии DSH версия плагина снова равна ей.
 
-Готовый архив: **https://федота.рф/download/plugins/fedot-token-seller-account-0.3.0-rc.2.1.tgz**
+Готовый архив: **https://федота.рф/download/plugins/fedot-token-seller-account-0.3.0-rc.2.2.tgz**
 
 1. Скачайте архив по ссылке выше и запомните, куда он попал (обычно «Загрузки»).
 2. На панели слева, под **«Новой сессией»**, нажмите кнопку **«Плагины»**
@@ -24,7 +24,7 @@
 3. Нажмите **«Добавить плагин»** и укажите **путь к скачанному файлу**:
 
    ```
-   C:\Users\<имя>\Downloads\fedot-token-seller-account-0.3.0-rc.2.1.tgz
+   C:\Users\<имя>\Downloads\fedot-token-seller-account-0.3.0-rc.2.2.tgz
    ```
 
    Именно путь к файлу на диске, а не адрес сайта. Распаковывать архив не нужно.
@@ -47,7 +47,7 @@
 То же самое без интерфейса, если удобнее:
 
 ```powershell
-dsh plugin --profile <профиль> add "C:\Users\<имя>\Downloads\fedot-token-seller-account-0.3.0-rc.2.1.tgz"
+dsh plugin --profile <профиль> add "C:\Users\<имя>\Downloads\fedot-token-seller-account-0.3.0-rc.2.2.tgz"
 ```
 
 Профиль `desktop` принадлежит приложению, и командная строка его не примет.
@@ -100,9 +100,9 @@ dsh plugin --profile <профиль> add "C:\Users\<имя>\Downloads\fedot-tok
 кода (`.map`) в репозиторий не положены: они весят больше самого кода, а
 харнесс их отсутствие переносит.
 
-Архив `fedot-token-seller-account-0.3.0-rc.2.1.tgz` собирается из этого
+Архив `fedot-token-seller-account-0.3.0-rc.2.2.tgz` собирается из этого
 каталога командой `pnpm pack` и лежит на витрине по адресу
-`token-seller/static/plugins/fedot-token-seller-account-0.3.0-rc.2.1.tgz`.
+`token-seller/static/plugins/fedot-token-seller-account-0.3.0-rc.2.2.tgz`.
 После обновления файлов в `lib/` архив нужно собрать заново и положить на
 витрину — иначе со страницы установки по-прежнему будет скачиваться старая
 сборка.
