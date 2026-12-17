@@ -55,16 +55,17 @@
 #
 # `compat`: системное сообщение уходит ролью `system` (`developer` сервис не
 # принимает), уровень рассуждений уходит полем `reasoning_effort` вместе с
-# `thinking` — это формат DeepSeek. Уровень `off` значит «ничего не отправлять»,
-# и он задаёт точку отсчёта, а не запрет: любой объявленный уровень человек
-# может выбрать в списке моделей.
+# `thinking` — это формат DeepSeek.
 #
-# Уровень по умолчанию — `off`. Без него список рисует первым отдельный пункт
-# «По умолчанию», а нам он не нужен: выключенный уровень и так означает «ничего
-# не отправлять» и стоит первым. С `reasoning: off` список идёт по возрастанию:
-# выключен, низкий, высокий, максимальный, и тот же `off` подставлен по
-# умолчанию. Запрос от этого не меняется: `off` переводится в отсутствие
-# `reasoning_effort`, как и раньше.
+# Уровни рассуждений — только `low`, `high`, `max`. Так их объявляет
+# официальная документация DeepSeek для V4-Pro и V4-Flash:
+# https://api-docs.deepseek.com/guides/thinking_mode/ (и
+# https://api-docs.deepseek.com/zh-cn/news/news260813.md — обе модели
+# поддерживают low/high/max). Размышления включены по умолчанию, официальный
+# уровень по умолчанию — `high`; поэтому `reasoning: high`, а не выключенный
+# режим. Уровня `off` в списке больше нет: выключить размышления выбором
+# пользователя нельзя. Алиасы запроса (minimal→low, medium/xhigh→high, ultra→max)
+# не показываем — в выборе три канонических уровня.
 #
 # `input`: без него `llm-pi-ai` считает модель текстовой и отказывает картинке
 # ещё до отправки — «модель не поддерживает изображение». Обе модели сервиса
@@ -81,7 +82,7 @@
         displayName: Token Seller
         api: openai-completions
         baseURL: !!js (process.env.TOKEN_SELLER_BASE_URL ?? 'https://xn--80ahc1bui.xn--p1ai').replace(/\/+$/u, '').replace(/\/v1$/u, '') + '/v1'
-        reasoning: off
+        reasoning: high
         compat:
           supportsDeveloperRole: false
           supportsReasoningEffort: true
@@ -94,7 +95,6 @@
               - text
               - image
             reasoningEfforts:
-              off: null
               low: low
               high: high
               max: max
@@ -105,6 +105,6 @@
               - text
               - image
             reasoningEfforts:
-              off: null
+              low: low
               high: high
               max: max
